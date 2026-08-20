@@ -1,0 +1,979 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade do Sopraa</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 2.5rem 1.25rem 5rem;
+    font: 16px/1.65 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    background: #fdfcfa; color: #1c1917;
+  }
+  main { max-width: 46rem; margin: 0 auto; }
+  h1 { font-size: 1.8rem; line-height: 1.25; margin: 0 0 .5rem; }
+  h2 { font-size: 1.35rem; margin: 2.5rem 0 .75rem; line-height: 1.3; }
+  h3 { font-size: 1.05rem; margin: 1.75rem 0 .5rem; }
+  a { color: #0d6e6e; }
+  hr { border: 0; border-top: 1px solid #e7e2da; margin: 2rem 0; }
+  blockquote {
+    margin: 1.25rem 0; padding: .75rem 1rem;
+    border-left: 3px solid #d9d2c7; background: #f6f3ee; border-radius: 0 6px 6px 0;
+  }
+  blockquote > :first-child { margin-top: 0; }
+  blockquote > :last-child { margin-bottom: 0; }
+  code { font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace; font-size: .9em;
+         background: #f0ece5; padding: .1em .35em; border-radius: 4px; }
+  .tabela { overflow-x: auto; margin: 1rem 0; }
+  table { border-collapse: collapse; font-size: .92rem; min-width: 100%; }
+  th, td { border: 1px solid #e0dad0; padding: .5rem .65rem; text-align: left; vertical-align: top; }
+  th { background: #f3efe8; }
+  .rodape { margin-top: 3.5rem; padding-top: 1rem; border-top: 1px solid #e7e2da;
+            font-size: .85rem; color: #6f675c; }
+  .minuta { position: sticky; top: 0; background: #b91c1c; color: #fff; text-align: center;
+            padding: .5rem 1rem; font-weight: 700; letter-spacing: .05em; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #171412; color: #e8e3dc; }
+    a { color: #67c9c9; }
+    hr { border-top-color: #35302a; }
+    blockquote { border-left-color: #4a4238; background: #211d19; }
+    code { background: #2a251f; }
+    th, td { border-color: #38322b; }
+    th { background: #241f1a; }
+    .rodape { border-top-color: #35302a; color: #9a9187; }
+  }
+</style>
+</head>
+<body>
+
+<main>
+<h1 id="política-de-privacidade-do-sopraa">Política de Privacidade do Sopraa</h1>
+<p><strong>Versão 2.0.</strong> Última revisão do texto: <strong>20/08/2026</strong>.
+Vigente a partir de <strong>20/08/2026</strong>.</p>
+<hr>
+<h2 id="sumário">Sumário</h2>
+<ol>
+<li><a href="#1-em-uma-p%C3%A1gina">Em uma página</a></li>
+<li><a href="#2-o-que-voc%C3%AA-vendedor-precisa-fazer">O que você, vendedor, precisa fazer</a></li>
+<li><a href="#3-quem-somos-e-a-quem-isto-se-aplica">Quem somos e a quem isto se aplica</a></li>
+<li><a href="#4-as-palavras-da-lei-em-portugu%C3%AAs-normal">As palavras da lei, em português normal</a></li>
+<li><a href="#5-os-dois-pap%C3%A9is-voc%C3%AA-controlador-o-sopraa-operador">Os dois papéis: você controlador, o Sopraa operador</a></li>
+<li><a href="#6-a-an%C3%A1lise-%C3%A9-autom%C3%A1tica--leia-isto-antes-de-tudo">A análise é automática — leia isto antes de tudo</a></li>
+<li><a href="#7-o-lead-algu%C3%A9m-que-nunca-concordou-com-nada">O lead: alguém que nunca concordou com nada</a></li>
+<li><a href="#8-o-que-o-sopraa-l%C3%AA-dentro-do-seu-computador">O que o Sopraa lê dentro do seu computador</a></li>
+<li><a href="#9-o-que-realmente-sai-do-seu-computador">O que realmente sai do seu computador</a></li>
+<li><a href="#10-o-que-fica-gravado-e-o-que-n%C3%A3o-fica">O que fica gravado, e o que não fica</a></li>
+<li><a href="#11-logs-o-lugar-onde-dado-aparece-sem-ningu%C3%A9m-ter-pedido">Logs: o lugar onde dado aparece sem ninguém ter pedido</a></li>
+<li><a href="#12-com-que-base-legal-tudo-isso-%C3%A9-tratado">Com que base legal tudo isso é tratado</a></li>
+<li><a href="#13-com-quem-compartilhamos-nossos-suboperadores">Com quem compartilhamos: nossos suboperadores</a></li>
+<li><a href="#14-transfer%C3%AAncia-internacional-art-33-da-lgpd">Transferência internacional (Art. 33 da LGPD)</a></li>
+<li><a href="#15-intelig%C3%AAncia-artificial-e-por-que-a-decis%C3%A3o-continua-sendo-sua">Inteligência artificial, e por que a decisão continua sendo sua</a></li>
+<li><a href="#16-por-quanto-tempo-os-dados-ficam-guardados">Por quanto tempo os dados ficam guardados</a></li>
+<li><a href="#17-seguran%C3%A7a">Segurança</a></li>
+<li><a href="#18-incidente-de-seguran%C3%A7a-quem-avisa-quem-e-em-quanto-tempo">Incidente de segurança: quem avisa quem, e em quanto tempo</a></li>
+<li><a href="#19-seus-direitos-e-como-exercer-de-verdade">Seus direitos, e como exercer de verdade</a></li>
+<li><a href="#20-cobran%C3%A7a-o-que-coletamos-para-cobrar-de-voc%C3%AA">Cobrança: o que coletamos para cobrar de você</a></li>
+<li><a href="#21-o-teste-gr%C3%A1tis-%C3%A9-um-por-pessoa-o-que-guardamos-para-impedir-o-segundo">O teste grátis é um por pessoa: o que guardamos para impedir o segundo</a></li>
+<li><a href="#22-conta-an%C3%B4nima--e-o-problema-de-n%C3%A3o-termos-como-te-avisar">Conta anônima — e o problema de não termos como te avisar</a></li>
+<li><a href="#23-crian%C3%A7as-e-adolescentes">Crianças e adolescentes</a></li>
+<li><a href="#24-com-quem-falar">Com quem falar</a></li>
+<li><a href="#25-mudan%C3%A7as-nesta-pol%C3%ADtica">Mudanças nesta política</a></li>
+</ol>
+<hr>
+<h2 id="1-em-uma-página">1. Em uma página</h2>
+<p>O Sopraa é uma extensão de navegador que funciona dentro do WhatsApp Web. Ele
+lê a conversa que está aberta na sua tela e sugere qual pode ser a sua próxima
+mensagem, com uma explicação. <strong>O Sopraa nunca envia mensagem por você.</strong> Quem
+escreve, revisa e aperta enviar é sempre você.</p>
+<p>Para conseguir sugerir, o conteúdo da conversa precisa sair do seu computador
+e ser analisado por uma inteligência artificial. Sem rodeio:</p>
+<ul>
+<li><strong>A análise é automática.</strong> Não existe botão de analisar. Com o painel do
+Sopraa aberto, toda conversa individual que você abrir é analisada sozinha —
+e cada mensagem nova que o lead mandar dispara uma análise nova. <strong>A seção 6
+é inteira sobre isso, e é a seção mais importante deste documento.</strong></li>
+<li><strong>Sai do seu computador:</strong> o nome do contato, até 24 mensagens recentes
+(cortadas em 320 caracteres cada) e algumas métricas da conversa.</li>
+<li><strong>Sai do Brasil:</strong> sim. O servidor e o banco ficam no Canadá; a análise de IA
+acontece nos Estados Unidos. A seção 14 explica com que base legal.</li>
+<li><strong>Nunca sai:</strong> o telefone do lead. Ele é lido, transformado em um código
+irreversível dentro do seu próprio navegador, e descartado ali mesmo.</li>
+<li><strong>Não fica gravado:</strong> o texto bruto das mensagens. Não existe tabela de
+mensagens no nosso banco.</li>
+<li><strong>Mas fica gravado o que a IA entendeu</strong> — e a IA é instruída a ser
+específica, citando o que o lead contou. Na prática, pedaços concretos da
+conversa sobrevivem dentro do resultado. A seção 10 mostra isso com
+honestidade, porque é o ponto onde quase toda política mente por omissão.</li>
+<li><strong>Você é o responsável legal</strong> pelos dados dos seus leads. O Sopraa é a
+ferramenta que trata esses dados sob sua ordem. A seção 5 explica.</li>
+<li><strong>Uma coisa aqui é dado seu, não do seu lead:</strong> para o teste grátis não se
+renovar sozinho, guardamos uma marca do seu navegador, o seu telefone e o seu
+IP. O teste passa a ser um por pessoa, e não um por conta. <strong>O IP nunca
+bloqueia ninguém</strong> — a seção 21 explica por que ele seria uma trava injusta e
+o que ele realmente faz.</li>
+</ul>
+<p>E o que a maioria das políticas não diz: <strong>existem lacunas neste produto
+hoje.</strong> Não há rotina automática apagando dado antigo, não há botão de excluir
+conta, suas anotações nunca são expurgadas, e não mantemos um registro de
+acesso nos moldes que o Marco Civil pede. As seções 11, 16 e 19 falam disso
+abertamente, em vez de prometer o que o software ainda não faz.</p>
+<hr>
+<h2 id="2-o-que-você-vendedor-precisa-fazer">2. O que você, vendedor, precisa fazer</h2>
+<p>Esta política te dá algumas obrigações. Elas estão espalhadas pelo texto
+porque cada uma nasce de um assunto diferente — mas você merece vê-las juntas,
+em um lugar só, antes de continuar lendo. São suas porque você é o controlador
+(seção 5).</p>
+<div class="tabela"><table><thead><tr><th>O que</th><th>Por quê</th><th>Onde está explicado</th></tr></thead><tbody><tr><td><strong>Feche o painel quando não quiser que uma conversa seja analisada.</strong> Hoje esse é o único controle que existe</td><td>A análise dispara sozinha em toda conversa individual aberta</td><td>Seção 6</td></tr>
+<tr><td><strong>Escolha e escreva a sua base legal</strong>, e faça o teste de balanceamento se for usar legítimo interesse</td><td>A LGPD cobra isso do controlador, não do operador</td><td>Seção 12</td></tr>
+<tr><td><strong>Responda aos seus leads</strong> quando eles pedirem acesso, correção ou exclusão</td><td>O dever de resposta é de quem decide o tratamento: você</td><td>Seção 19</td></tr>
+<tr><td><strong>Não use o Sopraa em conversas com dado sensível</strong> (saúde, religião, política, vida sexual, biometria, sindicato) sem consentimento específico do lead</td><td>Legítimo interesse não cobre dado sensível (Art. 11), e o Sopraa <strong>não tem filtro técnico</strong> para impedir que isso saia do país</td><td>Seção 12</td></tr>
+<tr><td><strong>Saiba que um pedido de exclusão feito por um lead apaga também as SUAS anotações</strong> sobre ele</td><td>A exclusão de contato remove análises, memória do lead e anotações</td><td>Seções 16 e 19</td></tr>
+<tr><td><strong>Se um lead for menor de idade</strong>, o tratamento exige atenção reforçada e a avaliação é sua</td><td>Art. 14 da LGPD</td><td>Seção 23</td></tr>
+<tr><td><strong>Revise as outras extensões instaladas</strong> com acesso ao WhatsApp Web</td><td>Elas leem o mesmo que nós lemos, e nós não controlamos isso</td><td>Seção 17</td></tr>
+<tr><td><strong>Vincule um e-mail à sua conta</strong></td><td>Sem e-mail, <strong>não temos nenhum canal para te avisar</strong> de incidente, de mudança nesta política ou de exclusão de dados feita por um lead — e perder uma conta anônima que já usou o teste grátis não devolve os 3 contatos</td><td>Seções 21 e 22</td></tr></tbody></table></div>
+<hr>
+<h2 id="3-quem-somos-e-a-quem-isto-se-aplica">3. Quem somos e a quem isto se aplica</h2>
+<p>Esta política é do <strong>Sopraa</strong>, operado por 65.460.516 LARISSA INACIO DE FREITAS (MEI),
+CNPJ 65.460.516/0001-64, com sede na Rua Sena Madureira, 699, Jardim Cumbica, Guarulhos/SP, CEP 07240-020.</p>
+<p>Ela se aplica a duas pessoas bem diferentes:</p>
+<ul>
+<li><strong>Você, o vendedor</strong> que instalou a extensão. Aqui chamado de &quot;você&quot; ou
+&quot;usuário&quot;.</li>
+<li><strong>O lead</strong>, ou seja, a pessoa do outro lado da conversa de WhatsApp. Essa
+pessoa não é cliente do Sopraa, nunca instalou nada e nunca concordou com
+nada. Mesmo assim ela é titular de dados pessoais e tem direitos. A seção 7 é
+inteira sobre ela.</li>
+</ul>
+<p>Se você é um lead e chegou até aqui porque descobriu que um vendedor usa o
+Sopraa, comece pela <strong>seção 7</strong> e depois vá para a <strong>seção 19</strong>.</p>
+<hr>
+<h2 id="4-as-palavras-da-lei-em-português-normal">4. As palavras da lei, em português normal</h2>
+<div class="tabela"><table><thead><tr><th>Palavra</th><th>O que quer dizer aqui</th></tr></thead><tbody><tr><td><strong>Dado pessoal</strong></td><td>Qualquer informação que identifique uma pessoa: nome, telefone, CPF, o que ela escreveu numa conversa.</td></tr>
+<tr><td><strong>Dado sensível</strong></td><td>Uma categoria especial e mais protegida: origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização religiosa/filosófica/política, dado referente a saúde ou vida sexual, dado genético ou biométrico (Art. 5º, II).</td></tr>
+<tr><td><strong>Titular</strong></td><td>A pessoa dona do dado. Você é titular dos seus dados. Cada lead é titular dos dados dele.</td></tr>
+<tr><td><strong>Tratamento</strong></td><td>Qualquer coisa feita com o dado: ler, enviar, analisar, guardar, apagar.</td></tr>
+<tr><td><strong>Controlador</strong></td><td>Quem decide por que e como o dado é tratado. <strong>É você.</strong></td></tr>
+<tr><td><strong>Operador</strong></td><td>Quem trata o dado seguindo a ordem do controlador. <strong>É o Sopraa.</strong></td></tr>
+<tr><td><strong>Suboperador</strong></td><td>Quem o operador contrata para conseguir prestar o serviço. Os nossos estão listados na seção 13.</td></tr>
+<tr><td><strong>Hash</strong></td><td>Um código gerado a partir de um dado, do qual não é possível voltar ao dado original. Usamos para identificar o contato sem guardar o telefone.</td></tr>
+<tr><td><strong>Teste de balanceamento</strong></td><td>Um documento curto que o controlador escreve para justificar o uso de legítimo interesse. Ele responde três perguntas: (1) qual é o interesse concreto — não &quot;melhorar o negócio&quot;, mas &quot;responder melhor a quem já me procurou&quot;; (2) o tratamento é realmente necessário para isso, ou dava para fazer com menos dado; (3) o que a pessoa razoavelmente esperava quando mandou aquela mensagem, e o que se faz para reduzir o impacto sobre ela. Se a resposta 3 te incomodar, a base legal é outra.</td></tr>
+<tr><td><strong>Cláusulas-padrão contratuais</strong></td><td>Um texto de contrato definido pela ANPD (Resolução CD/ANPD nº 19/2024) que empresas assinam para poder mandar dado pessoal para fora do Brasil. É um dos caminhos que o Art. 33 permite.</td></tr>
+<tr><td><strong>LGPD</strong></td><td>Lei 13.709/2018, a Lei Geral de Proteção de Dados.</td></tr>
+<tr><td><strong>ANPD</strong></td><td>Autoridade Nacional de Proteção de Dados, o órgão que fiscaliza a LGPD.</td></tr></tbody></table></div>
+<hr>
+<h2 id="5-os-dois-papéis-você-controlador-o-sopraa-operador">5. Os dois papéis: você controlador, o Sopraa operador</h2>
+<p><strong>Você é o controlador</strong> dos dados dos seus leads. Você já tinha essas
+conversas no seu WhatsApp antes do Sopraa existir. A lei coloca a decisão — e a
+responsabilidade que vem com ela — do lado de quem decide.</p>
+<p><strong>O Sopraa é o operador.</strong> Tratamos dado de lead por conta e ordem sua, para a
+finalidade que você contratou: gerar uma sugestão de mensagem. O Sopraa não usa
+os dados dos seus leads para finalidade própria, não os vende, não os cede, não
+os usa para prospectar ninguém e não os usa para treinar modelo nosso.</p>
+<p>Na prática:</p>
+<ul>
+<li><strong>A decisão é sua, mas ela é tomada uma vez, não a cada conversa.</strong> Você
+decide instalar o Sopraa e decide manter o painel aberto. A partir daí a
+análise acontece sozinha. Isso muda o desenho da sua responsabilidade e por
+isso tem seção própria — a <strong>seção 6</strong>.</li>
+<li><strong>Responder ao lead é responsabilidade sua.</strong> Se um lead exigir acesso ou
+exclusão, a lei manda ele procurar o controlador. A seção 19 mostra como
+ajudamos, em vez de te deixar sozinho.</li>
+<li><strong>Escolher a base legal é sua.</strong> A seção 12 explica as opções e qual é, na
+nossa leitura, a mais adequada. Quem responde por essa escolha perante a ANPD
+é o controlador.</li>
+<li><strong>Você autoriza nossos suboperadores.</strong> O Art. 39 exige que o operador siga
+as instruções do controlador, e subcontratar precisa da sua autorização. Ao
+usar o Sopraa você autoriza os suboperadores da <strong>seção 13</strong>, e tem o direito
+de se opor a mudanças nessa lista.</li>
+<li><strong>A gente responde pela nossa parte.</strong> Segurança, isolamento entre contas,
+não guardar o que dissemos que não guardamos, e cumprir a sua instrução.</li>
+<li><strong>Registro das operações.</strong> O Art. 37 obriga controlador <strong>e</strong> operador a
+manter registro das operações de tratamento. Este documento e o inventário
+técnico que o sustenta são a base do nosso; ele é atualizado a cada mudança
+de código que mexa em dado pessoal.</li>
+</ul>
+<p>Em um ponto específico o Sopraa é <strong>controlador</strong>, e não operador: nos dados da
+sua própria conta — seu e-mail, seu nome, seu CPF ou CNPJ, o contexto do que
+você vende, seu histórico de uso e sua situação de cobrança. Ali quem decide
+somos nós, e você é o titular.</p>
+<hr>
+<h2 id="6-a-análise-é-automática-leia-isto-antes-de-tudo">6. A análise é automática — leia isto antes de tudo</h2>
+<p>Esta seção existe porque a versão anterior deste documento dizia o contrário, e
+estava errada. É melhor corrigir do que manter um controle que não existe.</p>
+<h3 id="como-funciona-de-verdade">Como funciona de verdade</h3>
+<p>Com o painel do Sopraa aberto ao lado do WhatsApp Web, o Sopraa observa a
+página e reage sozinho. <strong>Não existe botão de &quot;analisar&quot;.</strong> O botão que aparece
+junto da sugestão é <strong>&quot;Usar esta mensagem&quot;</strong>, que escreve o texto na caixa de
+mensagem — e nem esse envia nada.</p>
+<p>A análise dispara quando <strong>todas</strong> estas condições valem ao mesmo tempo:</p>
+<ol>
+<li>O painel do Sopraa está aberto.</li>
+<li>Há uma conversa aberta no WhatsApp Web.</li>
+<li>A conversa <strong>não</strong> é grupo, lista de transmissão ou canal.</li>
+<li>A conversa tem pelo menos 3 mensagens legíveis.</li>
+<li>Aquele estado da conversa ainda não foi analisado.</li>
+</ol>
+<p>E o item 5 se renova: <strong>cada mensagem nova que o lead manda faz o Sopraa
+analisar de novo.</strong> Mensagens que você mesmo envia não disparam nada — quando a
+bola está com o lead, não há sugestão nova a dar.</p>
+<p>Em uma frase: <strong>abrir a conversa de um lead com o painel aberto já exporta o
+conteúdo dela para o nosso servidor no Canadá — e, se aquele trecho ainda não
+tiver sido analisado, também para a IA nos Estados Unidos — sem nenhuma decisão
+sua naquela conversa específica.</strong></p>
+<h3 id="o-que-reduz-o-alcance-disso-e-é-real">O que reduz o alcance disso — e é real</h3>
+<div class="tabela"><table><thead><tr><th>Freio</th><th>Efeito</th></tr></thead><tbody><tr><td>Grupos, listas de transmissão e canais são recusados antes de qualquer envio</td><td>Conversa que não é de lead nunca sai do seu computador</td></tr>
+<tr><td>Conversa com menos de 3 mensagens é recusada</td><td>Conversa vazia não vira análise</td></tr>
+<tr><td>A extensão espera 800 ms de silêncio na tela antes de reagir</td><td>Digitação e recibo de leitura não disparam análise</td></tr>
+<tr><td>O servidor guarda a impressão digital do trecho já analisado</td><td>Reabrir a mesma conversa sem mensagem nova <strong>não</strong> manda nada para a IA de novo: a resposta vem do que já existe</td></tr>
+<tr><td>Só as 24 mensagens mais recentes vão, cortadas em 320 caracteres</td><td>Conversa de dois anos não é despejada inteira</td></tr></tbody></table></div>
+<h3 id="o-controle-que-você-tem-e-a-falta-que-ele-faz">O controle que você tem, e a falta que ele faz</h3>
+<p><strong>Fechar o painel.</strong> É isso. Com o painel fechado, <strong>nada sai do seu
+computador</strong>: não há análise, não há envio, nada chega ao nosso servidor.</p>
+<p>Uma precisão que precisa ser feita, porque a diferença importa: <strong>fechar o
+painel não faz a extensão parar de ler.</strong> Enquanto o WhatsApp Web estiver
+aberto e a extensão estiver instalada e ativa, ela continua acompanhando a
+conversa aberta e montando a leitura <strong>dentro do seu navegador</strong> — só não tem
+para onde mandar. Para interromper também a leitura local, é preciso desativar
+ou remover a extensão, ou fechar o WhatsApp Web.</p>
+<p>Não existe hoje uma forma de manter o painel aberto e analisar só algumas
+conversas. Reconhecemos que isso é pouco. Um botão de &quot;analisar esta conversa&quot;,
+ou uma lista de conversas que o Sopraa deve ignorar, é a mudança de produto que
+tornaria o controle compatível com a expectativa que o texto anterior criava.
+Enquanto ela não existe, o texto descreve o produto, não o desejo.</p>
+<hr>
+<h2 id="7-o-lead-alguém-que-nunca-concordou-com-nada">7. O lead: alguém que nunca concordou com nada</h2>
+<p>Este é o ponto mais delicado do produto inteiro e a gente prefere encarar de
+frente a fingir que não existe.</p>
+<p>Quando uma conversa é analisada, os dados de outra pessoa são tratados. Essa
+pessoa não instalou o Sopraa, não assinou nada, não clicou em &quot;eu concordo&quot; e,
+muito provavelmente, não sabe que o Sopraa existe. Ainda assim, <strong>ela é titular
+de dados pessoais e a LGPD vale integralmente para ela.</strong></p>
+<p>O que fazemos para reduzir o peso disso, tecnicamente:</p>
+<ul>
+<li><strong>O telefone dela nunca chega ao nosso servidor.</strong> É lido do banco local do
+WhatsApp, virado hash SHA-256 dentro do seu próprio navegador, e descartado
+ali. O que trafega é o hash.</li>
+<li><strong>O conteúdo bruto das conversas não é guardado.</strong> Não existe tabela de
+mensagens.</li>
+<li><strong>A conversa não é usada para treinar nada nosso</strong> nem para melhorar o
+produto para outros usuários.</li>
+<li><strong>Nenhum outro usuário do Sopraa alcança esse dado.</strong> Cada tabela tem
+isolamento por usuário aplicado pelo próprio banco de dados.</li>
+<li><strong>Grupos e listas de transmissão nunca são analisados</strong> — nem saem do seu
+computador.</li>
+</ul>
+<p>O que continua sendo verdade, e não vamos maquiar:</p>
+<ul>
+<li><strong>O nome do contato sai do seu computador</strong> e vai junto com a conversa para a
+IA nos Estados Unidos.</li>
+<li><strong>O texto das mensagens dela sai do seu computador</strong>, sai do Brasil e é lido
+por um modelo de inteligência artificial. Não fica gravado no nosso banco,
+mas trafega.</li>
+<li><strong>O que a IA entendeu sobre ela fica gravado</strong> — e o modelo é instruído a
+citar coisas concretas da conversa. Ver a seção 10.</li>
+<li><strong>Ela nunca foi consultada, e a análise dispara sozinha</strong> (seção 6). A
+decisão de tratar os dados dela é do vendedor, tomada de uma vez, por
+instalação.</li>
+</ul>
+<p>Se você é lead e está lendo isto: seus direitos estão na <strong>seção 19</strong>, e valem
+mesmo que você nunca tenha ouvido falar do Sopraa até hoje.</p>
+<hr>
+<h2 id="8-o-que-o-sopraa-lê-dentro-do-seu-computador">8. O que o Sopraa lê dentro do seu computador</h2>
+<p>Tudo nesta seção acontece <strong>localmente</strong>, dentro do seu navegador. Ler não é o
+mesmo que enviar — a seção 9 mostra o que efetivamente sai.</p>
+<p>Esta leitura acontece sempre que o WhatsApp Web estiver aberto com a extensão
+ativa, <strong>mesmo com o painel do Sopraa fechado</strong>. O painel fechado impede o
+envio, não a leitura (seção 6).</p>
+<p>Do que está na tela do WhatsApp Web:</p>
+<ul>
+<li>As mensagens da conversa aberta (as últimas 50).</li>
+</ul>
+<p>Do banco de dados local do próprio WhatsApp, no seu computador:</p>
+<ul>
+<li>A direção de cada mensagem (quem mandou), o tipo (texto, áudio ou imagem) e o
+horário.</li>
+<li>O nome do contato, o nome de perfil e o telefone.</li>
+<li>Se aquela conversa é grupo, lista de transmissão ou canal.</li>
+</ul>
+<p>Duas garantias sobre esse acesso:</p>
+<ul>
+<li><strong>É somente leitura.</strong> Toda operação no banco local do WhatsApp é <code>readonly</code>.
+O Sopraa nunca escreve, altera ou apaga nada dentro do seu WhatsApp.</li>
+<li><strong>O Sopraa nunca envia mensagem.</strong> A função que escreve a sugestão na caixa
+de texto não dispara Enter, não clica no botão de enviar e não simula atalho
+de envio.</li>
+</ul>
+<p>A extensão pede apenas as permissões de navegador de que precisa: acesso a
+<code>web.whatsapp.com</code>, acesso ao nosso próprio servidor, painel lateral e
+armazenamento local. Ela não pede acesso ao resto da sua navegação.</p>
+<p>No armazenamento local do navegador ficam <strong>apenas os tokens da sua sessão</strong>.
+Nenhum conteúdo de conversa é guardado ali.</p>
+<hr>
+<h2 id="9-o-que-realmente-sai-do-seu-computador">9. O que realmente sai do seu computador</h2>
+<h3 id="a-cada-análise-automática-ver-seção-6">A cada análise (automática — ver seção 6)</h3>
+<div class="tabela"><table><thead><tr><th>O que</th><th>Sai do seu PC?</th><th>Detalhe</th></tr></thead><tbody><tr><td>Nome do contato</td><td><strong>Sim</strong></td><td>Como aparece no WhatsApp</td></tr>
+<tr><td>Telefone do lead</td><td><strong>Não</strong></td><td>Vira hash SHA-256 no seu navegador e é descartado</td></tr>
+<tr><td>Mensagens da conversa</td><td><strong>Sim</strong></td><td>Até 24 mensagens recentes, cada uma cortada em 320 caracteres</td></tr>
+<tr><td>Métricas da conversa</td><td><strong>Sim</strong></td><td>Tempo médio de resposta de cada lado, quem falou por último, há quanto tempo está parado, proporção de áudio</td></tr>
+<tr><td>Nome de perfil do lead</td><td><strong>Não</strong></td><td>É lido do banco local, mas não entra no envio</td></tr>
+<tr><td>Sua lista de conversas</td><td><strong>Não</strong></td><td>Só a conversa aberta</td></tr>
+<tr><td>Conversas de grupo</td><td><strong>Não</strong></td><td>Recusadas antes de qualquer envio</td></tr>
+<tr><td>Arquivos, fotos e áudios</td><td><strong>Não</strong></td><td>O áudio não é transcrito nem enviado; o Sopraa só sabe que era um áudio</td></tr>
+<tr><td>Seu histórico de navegação</td><td><strong>Não</strong></td><td>A extensão não tem acesso a outros sites</td></tr>
+<tr><td>Marca do aparelho</td><td><strong>Sim</strong></td><td>Um número aleatório sorteado pela extensão, para o teste grátis não se renovar sozinho. Seção 21</td></tr>
+<tr><td>Seu endereço IP</td><td><strong>Sim, inevitavelmente</strong></td><td>Todo pedido feito na internet carrega o IP de quem pediu; não é possível enviar um e não enviar o outro. O que muda é o que se faz com ele, e a seção 21 explica: ele é registrado, e nunca bloqueia ninguém</td></tr></tbody></table></div>
+<p>Repare que as duas últimas linhas são de natureza diferente de todas as outras
+desta tabela: elas não são dado do seu lead, são dado <strong>seu</strong>, e nelas nós
+somos controladores. A seção 21 é inteira sobre isso.</p>
+<h3 id="no-cadastro-do-seu-perfil-de-vendedor">No cadastro do seu perfil de vendedor</h3>
+<p>Se você informar o endereço do seu site ou do seu Instagram, <strong>o nosso servidor
+acessa aquele endereço, extrai o texto da página e envia até 6.000 caracteres
+desse texto para a IA nos Estados Unidos</strong>, para inferir o que você vende e
+para quem. Isso vale a pena dizer com todas as letras porque é um segundo
+caminho de saída de dado, separado da análise de conversa.</p>
+<p>Também saem, quando você preenche: o que você vende, para quem, e o estilo de
+comunicação que prefere.</p>
+<h3 id="quando-você-assina-um-plano-pago">Quando você assina um plano pago</h3>
+<p>Saem do seu computador, para o nosso servidor e de lá para o <strong>Asaas</strong>: seu
+<strong>nome completo</strong>, seu <strong>CPF ou CNPJ</strong> e seu <strong>e-mail</strong>. Dado de cartão nunca
+passa por aqui — o pagamento acontece na página do próprio Asaas. Detalhe na
+seção 20.</p>
+<h3 id="quando-você-cria-ou-salva-sua-conta">Quando você cria ou salva sua conta</h3>
+<p>Sai o seu <strong>e-mail</strong> e, se você definir uma, a sua <strong>senha</strong> — direto para o
+serviço de autenticação do Supabase, no Canadá.</p>
+<hr>
+<h2 id="10-o-que-fica-gravado-e-o-que-não-fica">10. O que fica gravado, e o que não fica</h2>
+<h3 id="o-inventário-do-nosso-banco">O inventário do nosso banco</h3>
+<blockquote>
+<p><strong>Este inventário foi levantado em 12/08/2026 e o produto andou desde então.</strong>
+As três últimas linhas foram acrescentadas em 19/08 e estão corretas; as
+tabelas de time, funil, etiquetas, agendamento e gravação de ligação ainda
+<strong>não</strong> aparecem aqui. Antes de publicar, este inventário precisa ser
+refeito contra o banco. Dizer &quot;estas são todas&quot; sem ter conferido é o tipo
+de frase que transforma uma imprecisão em declaração falsa.</p>
+</blockquote>
+<div class="tabela"><table><thead><tr><th>Onde</th><th>O que é</th><th>De quem</th></tr></thead><tbody><tr><td><code>profiles</code></td><td>Seu perfil de vendedor: o que você vende, para quem, seu estilo e o endereço do seu site</td><td>Seu</td></tr>
+<tr><td><code>analyses</code></td><td>O <strong>resultado</strong> da análise: perfil do lead, sugestão de mensagem, explicação e grau de confiança</td><td>Do lead e seu</td></tr>
+<tr><td><code>analyses</code> (hashes)</td><td>O hash do contato e a impressão digital do trecho analisado</td><td>Do lead</td></tr>
+<tr><td><code>lead_states</code></td><td>O que a IA entendeu do lead: um resumo da negociação e o estilo de comunicação dele</td><td>Do lead</td></tr>
+<tr><td><code>notes</code></td><td>As anotações que <strong>você</strong> escreve sobre cada contato</td><td>Suas, sobre o lead</td></tr>
+<tr><td><code>usage</code></td><td>Quantas análises você usou no mês e qual é a sua cota</td><td>Seu</td></tr>
+<tr><td><code>subscriptions</code></td><td>Seu plano (grátis, mensal ou anual), o status do pagamento, até quando o acesso pago vale, e os identificadores da sua conta e da sua assinatura no Asaas</td><td>Seu</td></tr>
+<tr><td>Serviço de autenticação</td><td>Seu identificador de usuário, seu e-mail (se você vinculou um) e a senha em forma cifrada</td><td>Seu</td></tr>
+<tr><td><code>ponte_contas</code></td><td>O <strong>seu</strong> número de WhatsApp, quando você conecta o seu aparelho para agendar mensagens, e o estado dessa conexão</td><td>Seu</td></tr>
+<tr><td><code>teste_marcas</code></td><td>A marca do seu navegador, o seu telefone e o seu IP, para o teste grátis ser um por pessoa. <strong>Seção 21</strong></td><td>Seu</td></tr>
+<tr><td><code>teste_liberacoes</code></td><td>As marcas que foram desbloqueadas à mão, quando alguém foi travado por engano. <strong>Seção 21</strong></td><td>Seu</td></tr></tbody></table></div>
+<h3 id="o-que-não-fica-gravado-por-decisão-de-projeto">O que não fica gravado, por decisão de projeto</h3>
+<ul>
+<li><strong>O conteúdo bruto das conversas.</strong> Não existe tabela de mensagens no banco.
+Isso não é uma promessa de política: é uma ausência estrutural. O texto
+trafega, é analisado e é descartado. Ressalva importante: <strong>ausência de
+tabela não é ausência de log</strong> — ver a seção 11.</li>
+<li><strong>O telefone do lead.</strong> Só o hash. Note a palavra <strong>lead</strong>: o seu próprio
+número é guardado, quando você conecta o seu WhatsApp e para o teste grátis
+não se renovar sozinho (seções 21 e 22). A regra de nunca guardar telefone
+sempre valeu para quem está do outro lado da conversa, e continua valendo.</li>
+<li><strong>Dados de cartão ou conta bancária.</strong> Não existe campo para isso.</li>
+</ul>
+<h3 id="a-parte-que-quase-toda-política-esconde-o-resultado-carrega-a-conversa">A parte que quase toda política esconde: o resultado carrega a conversa</h3>
+<p>Dizer &quot;o conteúdo não é guardado&quot; é verdade e é insuficiente. O que fica
+gravado em <code>analyses.result</code> e em <code>lead_states.summary</code> é o que a IA escreveu —
+e a IA é <strong>instruída a ser específica</strong>: a usar o problema que o lead contou, o
+prazo dele, o tamanho da empresa dele, o que ele disse que importa; e a
+explicação obrigatória precisa citar algo concreto <strong>daquela</strong> conversa.</p>
+<p>A consequência é direta: <strong>fatos que o lead contou sobrevivem no banco, dentro
+de um texto gerado.</strong> Não é a conversa; é um resumo que pode conter as partes
+mais reveladoras dela. Quem lê o resultado de uma análise sabe coisas sobre o
+lead.</p>
+<p>O nome do contato entra no pedido enviado à IA, então ele também pode reaparecer
+dentro desse texto gravado.</p>
+<p>Tratamos esse conteúdo como dado pessoal do lead para todos os efeitos —
+inclusive para exclusão (seção 19) e para a base legal (seção 12).</p>
+<h3 id="sobre-os-hashes-com-honestidade-técnica">Sobre os hashes, com honestidade técnica</h3>
+<p><strong>O hash do contato.</strong> Não é reversível: ninguém pega o hash e recalcula o
+telefone. Mas ele é <strong>determinístico</strong> — o mesmo telefone sempre gera o mesmo
+código. É isso que permite reconhecer o mesmo lead entre uma análise e outra, e
+é também o que torna possível localizar e apagar os dados de um lead que peça
+isso. Como telefone brasileiro tem formato previsível, quem já tivesse um
+número em mãos poderia testar se ele corresponde a um hash nosso. Por isso
+tratamos o hash como dado pessoal, e não como dado anônimo — que é a leitura
+correta sob a LGPD.</p>
+<p><strong>Quando não há telefone, o hash é do nome.</strong> Isto precisa ser dito porque
+muda três coisas. Se o Sopraa não conseguir ler o telefone no banco local do
+WhatsApp — acontece com o identificador novo que o WhatsApp usa em alguns
+contatos, e acontece quando a leitura do banco local falha —, o hash é
+calculado a partir do <strong>nome do contato como está salvo no seu celular</strong>,
+em letras minúsculas. Nesse caso:</p>
+<ol>
+<li><strong>Dois contatos diferentes salvos com o mesmo nome geram o mesmo hash</strong>, e o
+Sopraa passa a tratá-los como a mesma pessoa: a memória de um aparece na
+análise do outro.</li>
+<li><strong>Um lead que peça exclusão informando o número não será encontrado</strong>, porque
+o hash guardado não veio do número. Ver seção 19.</li>
+<li>O nome também é dado pessoal, então o hash continua sendo dado pessoal.</li>
+</ol>
+<p>Quando isso acontece, o painel mostra <strong>&quot;leitura parcial&quot;</strong> embaixo do nome do
+contato. É o sinal visível de que a identificação daquele contato é pelo nome.</p>
+<p><strong>A impressão digital do trecho analisado</strong> (<code>conversation_hash</code>) é calculada
+a partir do texto exato das mensagens enviadas. Ela existe só para o servidor
+reconhecer que aquele trecho já foi analisado e não gastar uma nova análise.
+Também não é reversível — mas, como qualquer hash, permite a quem já tenha um
+texto candidato testar se ele confere.</p>
+<hr>
+<h2 id="11-logs-o-lugar-onde-dado-aparece-sem-ninguém-ter-pedido">11. Logs: o lugar onde dado aparece sem ninguém ter pedido</h2>
+<p>Quase nenhuma política de privacidade de produto pequeno tem esta seção. A
+nossa tem porque, sem ela, a frase &quot;não há onde guardar o conteúdo&quot; fica
+tecnicamente incompleta: <strong>log é onde.</strong></p>
+<h3 id="o-que-existe-hoje">O que existe hoje</h3>
+<p>Nossas funções de servidor rodam na Supabase, que captura automaticamente a
+saída delas e os registros de requisição da plataforma. Nesses registros pode
+aparecer:</p>
+<div class="tabela"><table><thead><tr><th>Situação</th><th>O que pode ir para o log</th></tr></thead><tbody><tr><td>A cobrança falha no Asaas</td><td>O corpo do erro devolvido pelo Asaas, que <strong>pode ecoar o que enviamos</strong> — inclusive nome, CPF/CNPJ e e-mail</td></tr>
+<tr><td>A chamada à IA falha</td><td>O objeto de erro devolvido pelo provedor, que pode conter trechos do pedido</td></tr>
+<tr><td>A busca do seu site é barrada</td><td>O endereço que foi recusado</td></tr>
+<tr><td>Operação normal</td><td>Contagem de tokens, identificadores de assinatura, mensagens de erro do banco</td></tr></tbody></table></div>
+<p>O que <strong>não</strong> vai para o log em operação normal: o texto das conversas. Não há
+nenhuma instrução no código que imprima mensagem de lead em log.</p>
+<h3 id="o-que-não-existe-e-é-uma-lacuna-declarada">O que não existe, e é uma lacuna declarada</h3>
+<ul>
+<li><strong>Não existe tabela de registro de acesso no nosso banco.</strong> O Art. 15 da Lei
+12.965/2014 (Marco Civil da Internet) obriga o provedor de aplicações
+constituído como pessoa jurídica a guardar registros de acesso por seis
+meses, em ambiente controlado. <strong>Hoje nós não fazemos isso.</strong> Os únicos
+registros que existem são os operacionais da plataforma, com retenção curta
+definida por ela e não por nós.</li>
+<li><strong>Não existe rotina que limpe dado pessoal dos logs</strong> antes de eles serem
+gravados, nem política de retenção nossa sobre eles.</li>
+</ul>
+<p>Estamos declarando isso em vez de escrever a frase confortável de que
+&quot;mantemos registros pelo prazo legal&quot;. Quando existir, esta seção muda.</p>
+<hr>
+<h2 id="12-com-que-base-legal-tudo-isso-é-tratado">12. Com que base legal tudo isso é tratado</h2>
+<p>A LGPD exige que todo tratamento tenha uma hipótese legal. Estas são as nossas.</p>
+<div class="tabela"><table><thead><tr><th>Dado</th><th>Para que</th><th>Base legal</th><th>Nosso papel</th></tr></thead><tbody><tr><td>Sua conta, seu perfil de vendedor, sua cota de uso</td><td>Fazer o produto funcionar</td><td>Execução de contrato — Art. 7º, V</td><td>Controlador</td></tr>
+<tr><td>Seu nome, CPF/CNPJ e e-mail para cobrança; sua assinatura e status de pagamento</td><td>Emitir cobrança e cumprir obrigação fiscal</td><td>Execução de contrato e obrigação legal — Art. 7º, V e II</td><td>Controlador</td></tr>
+<tr><td>Conversa, nome e hash do contato do seu lead</td><td>Gerar a sugestão que o produto entrega</td><td><strong>Definida por você, controlador.</strong> Nossa leitura: legítimo interesse — Art. 7º, IX</td><td>Operador, seguindo sua instrução (Art. 39)</td></tr>
+<tr><td>Registros operacionais e de erro</td><td>Segurança e diagnóstico</td><td>Legítimo interesse — Art. 7º, IX</td><td>Controlador</td></tr>
+<tr><td>Marca do aparelho, seu telefone e seu IP</td><td>Impedir o uso repetido do teste grátis</td><td>Legítimo interesse — Art. 7º, IX</td><td>Controlador — <strong>detalhado na seção 21</strong></td></tr></tbody></table></div>
+<p>Repare que <strong>Art. 39 não é base legal</strong> — é a regra que define o dever do
+operador de seguir a instrução do controlador. A base legal do dado do lead
+continua sendo escolhida por você.</p>
+<h3 id="sobre-o-legítimo-interesse-sendo-direto-com-você">Sobre o legítimo interesse, sendo direto com você</h3>
+<p>O raciocínio a favor: existe uma conversa comercial já em andamento, iniciada
+pelo próprio lead ou aceita por ele, e a expectativa legítima dele é ser
+atendido por aquele vendedor. Analisar essa conversa para responder melhor está
+dentro dessa expectativa.</p>
+<p>O raciocínio contra, que você precisa conhecer antes de assinar embaixo:</p>
+<ol>
+<li><strong>A análise não é seletiva.</strong> Ela dispara em toda conversa individual aberta
+com o painel ligado (seção 6). O argumento do legítimo interesse é mais
+confortável quando o controlador escolhe conversa a conversa; aqui a escolha
+é por instalação. Isso não derruba a base legal, mas puxa peso para o lado
+do titular no teste de balanceamento e <strong>precisa aparecer no documento que
+você escrever</strong>.</li>
+<li><strong>O tratamento inclui transferência internacional</strong> (seção 14). Isso também
+entra no teste.</li>
+<li><strong>O que fica gravado inclui fatos que o lead contou</strong> (seção 10).</li>
+</ol>
+<p><strong>O teste de balanceamento é seu dever.</strong> O Art. 10, § 3º permite que a ANPD
+solicite ao controlador um relatório de impacto à proteção de dados pessoais
+quando o tratamento se apoiar em legítimo interesse. Quem faz esse relatório é
+você. O que fazemos: fornecer, quando você pedir, as informações técnicas desta
+política em formato utilizável para o seu relatório. A definição de teste de
+balanceamento está no glossário da seção 4, com as três perguntas que ele
+responde.</p>
+<h3 id="dado-sensível-onde-o-legítimo-interesse-não-serve-e-nós-não-te-protegemos">Dado sensível: onde o legítimo interesse não serve, e nós não te protegemos</h3>
+<p>O Art. 11 exige base legal própria para dado sensível — saúde, religião, opinião
+política, vida sexual, biometria, filiação sindical. <strong>Legítimo interesse não
+está entre as hipóteses admitidas.</strong> Para tratar dado sensível você precisa,
+via de regra, de consentimento específico e destacado do titular.</p>
+<p>E aqui vem a parte incômoda: <strong>o Sopraa não tem nenhum filtro que detecte dado
+sensível antes de enviar a conversa para fora do Brasil.</strong> Não existe lista de
+termos bloqueados, não existe classificador, não existe confirmação antes do
+envio. Se a conversa contém informação de saúde, ela sai — automaticamente, do
+mesmo jeito que qualquer outra.</p>
+<p>Se o seu ramo toca esses assuntos — clínica, consultório, laboratório, igreja,
+sindicato, partido, advocacia criminal ou de família —, <strong>o único controle que
+existe hoje é fechar o painel</strong>. Considere isso seriamente antes de usar o
+Sopraa nesse contexto.</p>
+<hr>
+<h2 id="13-com-quem-compartilhamos-nossos-suboperadores">13. Com quem compartilhamos: nossos suboperadores</h2>
+<p>O Sopraa não vende, não aluga e não cede dado pessoal para ninguém. O que
+existe é o compartilhamento estritamente necessário para o produto funcionar —
+e ele está inteiro nesta tabela. Não há outros. Não há ferramenta de analytics,
+de rastreamento de erro, de mapa de calor, de anúncio ou de CRM embutida na
+extensão ou no servidor.</p>
+<div class="tabela"><table><thead><tr><th>Empresa</th><th>O que recebe</th><th>Para quê</th><th>País</th></tr></thead><tbody><tr><td><strong>Supabase</strong></td><td>Tudo que está na seção 10, mais os dados que trafegam nas funções de servidor</td><td>Banco de dados, autenticação e execução das funções de servidor</td><td><strong>Canadá</strong> (região <code>ca-central-1</code>)</td></tr>
+<tr><td><strong>Anthropic</strong> (modelo Claude)</td><td>Nome do contato, até 24 mensagens recentes cortadas em 320 caracteres, métricas da conversa e o resumo anterior do lead. Separadamente: até 6.000 caracteres do texto do seu site</td><td>Gerar a sugestão, a explicação e o perfil do lead; inferir o que você vende</td><td><strong>Estados Unidos</strong></td></tr>
+<tr><td><strong>Asaas</strong></td><td>Seu nome completo, CPF ou CNPJ e e-mail</td><td>Emitir e processar a cobrança da assinatura</td><td><strong>Brasil</strong></td></tr></tbody></table></div>
+<p>Além disso, podemos compartilhar dados com <strong>autoridades públicas</strong> mediante
+requisição formal ou ordem judicial, e informaremos você sempre que a lei ou a
+ordem não proibirem expressamente.</p>
+<h3 id="compromissos-sobre-esta-lista">Compromissos sobre esta lista</h3>
+<ul>
+<li><strong>Ela é exaustiva.</strong> Se um dia houver mais alguém, ele aparece aqui antes de
+passar a receber qualquer dado.</li>
+<li><strong>Inclusão, substituição ou exclusão de suboperador é comunicada</strong> nesta
+seção, com a data de revisão no topo atualizada, e — quando houver e-mail
+vinculado à sua conta — por e-mail, <strong>antes</strong> de a mudança valer.</li>
+<li><strong>Você pode se opor.</strong> Se você não concordar com a entrada de um novo
+suboperador, pode nos dizer e cancelar a assinatura antes de a mudança entrar
+em vigor, sem penalidade. Como o Art. 39 coloca a subcontratação sob a sua
+autorização, essa objeção é um direito seu, não uma cortesia.</li>
+<li><strong>Nenhum deles recebe o telefone do seu lead</strong>, porque ele nunca sai do seu
+computador.</li>
+</ul>
+<hr>
+<h2 id="14-transferência-internacional-art-33-da-lgpd">14. Transferência internacional (Art. 33 da LGPD)</h2>
+<p><strong>Sim, os dados saem do Brasil.</strong> Colocamos isso com todas as letras porque é
+exigência do Art. 33 e porque esconder seria pior.</p>
+<div class="tabela"><table><thead><tr><th>Para onde</th><th>O que vai</th><th>O que acontece lá</th></tr></thead><tbody><tr><td><strong>Supabase — Canadá (<code>ca-central-1</code>)</strong></td><td>O banco inteiro (seção 10) e tudo que passa pelas funções de servidor, inclusive o conteúdo das conversas enquanto ele está sendo processado, e os logs da seção 11</td><td><strong>Fica armazenado.</strong> É aqui que mora todo o dado permanente do Sopraa</td></tr>
+<tr><td><strong>Anthropic — Estados Unidos</strong></td><td>Conteúdo das mensagens, nome do contato, métricas, o resumo anterior do lead e até 6.000 caracteres do texto do seu site</td><td>É analisado e a resposta volta. <strong>Nós não armazenamos o conteúdo enviado.</strong> O que acontece com ele do lado do fornecedor é regido pelos termos comerciais e pelo DPA da Anthropic — ver o fim desta seção</td></tr></tbody></table></div>
+<h3 id="com-que-base-legal-essas-transferências-acontecem">Com que base legal essas transferências acontecem</h3>
+<p>As duas — Canadá e Estados Unidos — se enquadram no <strong>Art. 33, II, alínea &quot;b&quot;
+da LGPD</strong>: transferência internacional realizada mediante <strong>cláusulas-padrão
+contratuais</strong>, cujo conteúdo obrigatório foi aprovado pela <strong>Resolução CD/ANPD
+nº 19, de 23 de agosto de 2024</strong>, que regulamenta os artigos 33 a 36 da lei.</p>
+<p>Duas coisas precisam ficar claras, e é aqui que muitos documentos brasileiros
+escorregam:</p>
+<ul>
+<li><strong>O Canadá não é país de &quot;proteção adequada&quot; para a LGPD.</strong> A adequação de
+que se fala em outros contextos é decisão da Comissão Europeia, não do
+direito brasileiro. Sob a LGPD, o juízo de adequação de um país cabe à ANPD
+(Art. 34), e <strong>a ANPD não editou nenhum ato reconhecendo o Canadá</strong>. Por
+isso não invocamos o Art. 33, I para o Canadá — mesmo sendo o país onde fica
+o banco inteiro. O enquadramento é contratual, como o dos Estados Unidos.</li>
+<li><strong>Não basta escrever &quot;cláusulas-padrão&quot; aqui.</strong> Elas precisam estar
+efetivamente firmadas com cada fornecedor.</li>
+</ul>
+<h3 id="o-que-está-efetivamente-firmado-fornecedor-por-fornecedor">O que está efetivamente firmado, fornecedor por fornecedor</h3>
+<ul>
+<li><strong>Anthropic.</strong> Os termos comerciais da API incorporam automaticamente o
+<strong>Acordo de Processamento de Dados (DPA)</strong> da Anthropic, com cláusulas
+contratuais de proteção de dados no modelo internacional. Ele vale para todo
+cliente comercial da API, sem assinatura separada — e o Sopraa é um.</li>
+<li><strong>Supabase.</strong> O DPA da Supabase é firmado pelo próprio painel deles, e
+incorpora cláusulas contratuais do mesmo modelo. Aceito em <strong>20/08/2026</strong>.</li>
+</ul>
+<h3 id="e-a-honestidade-que-quase-nenhuma-política-brasileira-escreve">E a honestidade que quase nenhuma política brasileira escreve</h3>
+<p>As cláusulas embutidas nesses DPAs seguem o <strong>modelo internacional</strong> (o das
+cláusulas-padrão europeias), não o texto literal aprovado pela Resolução
+CD/ANPD nº 19/2024 — fornecedor global não assina papel específico de cada
+país para cada cliente pequeno, e fingir o contrário aqui seria mentira.</p>
+<p>O que essas cláusulas garantem na prática é o que importa ao titular:
+obrigação contratual de proteger o dado, limitação de uso ao serviço
+contratado, dever de segurança e de notificação de incidente. Publicamos esta
+política <strong>dizendo isso abertamente</strong>, em vez de afirmar uma conformidade
+formal que não existe — e assumimos o compromisso de aderir às cláusulas no
+texto da ANPD assim que cada fornecedor as oferecer aos clientes do nosso
+porte. Se essa diferença for inaceitável para você, a seção 19 diz como
+exercer seus direitos, inclusive o de não usar o produto.</p>
+<hr>
+<h2 id="15-inteligência-artificial-e-por-que-a-decisão-continua-sendo-sua">15. Inteligência artificial, e por que a decisão continua sendo sua</h2>
+<p>A sugestão do Sopraa é produzida por um modelo de linguagem da Anthropic. Três
+coisas importam:</p>
+<ul>
+<li><strong>Nada é decidido automaticamente sobre ninguém.</strong> O Sopraa não aprova
+crédito, não classifica risco, não exclui lead e não toma decisão com efeito
+jurídico. Ele escreve uma sugestão de texto. Você lê, edita, descarta ou
+envia. O Art. 20 da LGPD trata de decisões automatizadas que afetam interesses
+do titular — não é o caso aqui, justamente porque existe uma pessoa decidindo
+no meio do caminho. Ainda assim, se um titular pedir revisão do perfil que a
+IA formou dele, atendemos: o direito está listado na seção 19.</li>
+<li><strong>A IA erra.</strong> A sugestão pode conter interpretação equivocada do lead. Você
+é quem revisa antes de enviar.</li>
+<li><strong>O perfil do lead é uma opinião do modelo</strong>, não um fato sobre a pessoa. Ele
+fica gravado como tal, e é isso que ele é quando você o lê.</li>
+</ul>
+<p>O que é automático não é a decisão — é o <strong>envio</strong> (seção 6). Essa distinção
+importa: o Art. 20 não se aplica, mas o Art. 6º, III (necessidade) e o Art. 6º,
+VI (transparência) se aplicam com força total, e é por isso que a seção 6
+existe.</p>
+<hr>
+<h2 id="16-por-quanto-tempo-os-dados-ficam-guardados">16. Por quanto tempo os dados ficam guardados</h2>
+<p>Aqui vamos contrariar o costume do mercado e <strong>não prometer o que o software
+ainda não faz.</strong></p>
+<div class="tabela"><table><thead><tr><th>Assunto</th><th>O que existe hoje, de verdade</th><th>O que ainda falta</th></tr></thead><tbody><tr><td><strong>Apagar os dados de um lead</strong></td><td>Existe no banco uma função que apaga tudo de um contato: análises, memória do lead e anotações, respeitando o isolamento por usuário</td><td><strong>Não há botão na extensão</strong>, e a função só roda a partir da sessão autenticada do próprio vendedor. Na prática, hoje o pedido é executado à mão por uma pessoa da nossa equipe. Ver seção 19</td></tr>
+<tr><td><strong>Expurgo de dado antigo</strong></td><td>Existe no banco uma função que apaga análises e memórias de lead com mais de 180 dias</td><td><strong>Ela não roda sozinha.</strong> Não há agendamento nenhum no projeto. Na prática, <strong>dado antigo continua no banco</strong></td></tr>
+<tr><td><strong>Suas anotações</strong></td><td>Ficam <strong>para sempre</strong>, até você apagá-las ou até um pedido de exclusão daquele lead removê-las</td><td>O expurgo por tempo <strong>não</strong> toca em anotações, por decisão explícita de projeto: são suas, e quem decide apagá-las é você. Mas isso significa que <strong>texto livre que você escreveu sobre uma pessoa não tem prazo nenhum</strong> — e o Art. 6º, III e os Arts. 15 e 16 pedem que tenha</td></tr>
+<tr><td><strong>Excluir a conta inteira</strong></td><td>O banco está estruturado para que, removido o usuário, o que está ligado a ele seja apagado em cascata: perfil, análises, anotações, uso e assinatura</td><td><strong>Não existe fluxo de exclusão de conta.</strong> Não há botão, não há tela, não há autoatendimento. O pedido é atendido por atendimento humano</td></tr>
+<tr><td><strong>Registros de acesso</strong></td><td>Nada. Ver seção 11</td><td>Não temos guarda de registros de acesso nos moldes do Art. 15 do Marco Civil</td></tr>
+<tr><td><strong>Seu IP (antifraude do teste)</strong></td><td>Prazo de <strong>90 dias</strong>, escrito no código e não em promessa: a rotina de expurgo apaga IP com mais de 90 dias</td><td><strong>A rotina é a mesma da linha &quot;expurgo de dado antigo&quot; acima, e ela não roda sozinha.</strong> Enquanto for assim, peça pelo canal da seção 24 e nós apagamos na hora. Ver seção 21</td></tr>
+<tr><td><strong>Marca do aparelho e seu telefone (antifraude do teste)</strong></td><td>Ficam enquanto a sua conta existir</td><td>Não é falta: apagá-los por idade desfaria a trava que eles existem para sustentar. Ver seção 21</td></tr>
+<tr><td><strong>Dados de cobrança</strong></td><td>Ficam enquanto a relação existir</td><td>Depois do encerramento, são mantidos pelo prazo exigido pela legislação fiscal</td></tr>
+<tr><td><strong>Logs operacionais</strong></td><td>Retenção definida pela plataforma, não por nós. Ver seção 11</td><td>Falta política própria de retenção e limpeza</td></tr></tbody></table></div>
+<p>Traduzindo sem eufemismo: <strong>hoje, o padrão real é que o dado permaneça
+armazenado.</strong> A capacidade técnica de apagar existe e foi construída; a
+automação e a interface que a tornariam rotina, não. Enquanto for assim, este
+documento vai dizer isso.</p>
+<p>O que depende só de nós, e vale desde já:</p>
+<ul>
+<li>Pedido de exclusão feito pelo canal da seção 24 é executado, no prazo da
+seção 19, do jeito que a seção 19 descreve — inclusive quando isso significa
+alguém rodando um comando à mão.</li>
+<li>Se você encerrar a assinatura e pedir a exclusão, ela é feita. Só não é
+automática ainda.</li>
+</ul>
+<p>Quando o expurgo passar a rodar sozinho e a exclusão de conta virar um botão,
+esta seção muda e a data de revisão no topo muda junto.</p>
+<hr>
+<h2 id="17-segurança">17. Segurança</h2>
+<h3 id="o-que-está-implementado">O que está implementado</h3>
+<ul>
+<li><strong>Isolamento por usuário no banco</strong>, aplicado pelo próprio PostgreSQL em
+todas as tabelas. Um usuário nunca alcança dado de outro. Não depende de o
+aplicativo lembrar de filtrar: o banco recusa.</li>
+<li><strong>Escrita restrita.</strong> O resultado de uma análise, o contador de cota e o
+status da sua assinatura são gravados apenas pelo servidor. O cliente não
+consegue forjar assinatura ativa nem zerar o próprio uso.</li>
+<li><strong>A chave da API de IA nunca fica na extensão.</strong> Toda chamada passa por uma
+função de servidor autenticada.</li>
+<li><strong>A extensão não guarda conteúdo de conversa</strong> no armazenamento do navegador
+— só os tokens da sessão.</li>
+<li><strong>Política de segurança de conteúdo (CSP) no painel da extensão</strong>, que
+autoriza o painel a falar apenas com o nosso próprio servidor. Precisão
+importante: essa política vale para as <strong>páginas da extensão</strong>; o código que
+roda dentro da página do WhatsApp não é coberto por ela, e o que o limita ali
+são as permissões declaradas da extensão.</li>
+<li><strong>Trânsito sempre criptografado</strong> (HTTPS/TLS).</li>
+<li><strong>Proteção contra SSRF na função que busca o seu site.</strong> O endereço
+informado é validado contra faixas de rede internas e nomes de host reservados
+antes de qualquer requisição, e a função <strong>não segue redirecionamento algum</strong>:
+se o site responder com um redirecionamento, a busca é recusada em vez de
+seguida.</li>
+<li><strong>O webhook de cobrança tem autenticação própria</strong>, com comparação de token
+em tempo constante, porque é ele quem libera acesso pago.</li>
+<li><strong>A sua senha vai do painel direto para o serviço de autenticação</strong>, que a
+guarda de forma cifrada. Ela não passa pelas nossas funções de servidor, não
+é gravada em nenhuma tabela nossa e não aparece em log.</li>
+</ul>
+<h3 id="o-que-o-sopraa-não-protege-e-você-deve-saber">O que o Sopraa não protege, e você deve saber</h3>
+<ul>
+<li><strong>Quem tem acesso ao seu computador desbloqueado</strong> vê tudo, abrindo o
+WhatsApp Web diretamente. Nenhuma extensão protege contra isso.</li>
+<li><strong>Outras extensões instaladas</strong> com permissão em <code>web.whatsapp.com</code> leem o
+mesmo conteúdo do WhatsApp que nós lemos. Vale revisar o que você instalou.</li>
+<li><strong>Dado sensível não é filtrado antes do envio</strong> (seção 12).</li>
+<li><strong>Dado pessoal pode aparecer em log</strong> (seção 11).</li>
+<li>Nenhum sistema é inviolável.</li>
+</ul>
+<hr>
+<h2 id="18-incidente-de-segurança-quem-avisa-quem-e-em-quanto-tempo">18. Incidente de segurança: quem avisa quem, e em quanto tempo</h2>
+<p>Esta seção é curta e precisa, porque a versão anterior deste documento errava o
+sujeito da obrigação.</p>
+<p><strong>Quando o dado é do seu lead, o Sopraa é operador.</strong> O dever de comunicar a
+ANPD e os titulares é do <strong>controlador</strong> — você (Art. 48 da LGPD). O nosso
+dever é te dar condição de cumprir o seu. Então:</p>
+<ul>
+<li>Comunicamos <strong>você</strong>, sem demora injustificada, assim que soubermos que um
+incidente afetou dados tratados por sua conta, com o que sabemos: o que
+aconteceu, quais dados foram afetados, quando, e o que já fizemos.</li>
+<li>Fornecemos as informações técnicas de que você precisar para a comunicação à
+ANPD e aos titulares.</li>
+<li><strong>O prazo que corre contra você é de 3 (três) dias úteis</strong>, contados de
+quando você souber que o incidente afetou dados pessoais, conforme o Art. 6º
+da Resolução CD/ANPD nº 15, de 24 de abril de 2024. Por isso nós avisamos
+rápido: o relógio é seu.</li>
+</ul>
+<p><strong>Quando o dado é da sua conta</strong> — seu e-mail, nome, CPF/CNPJ, plano,
+histórico de uso — o Sopraa é controlador, e aí a comunicação à ANPD e a você
+é nossa, no mesmo prazo de 3 dias úteis.</p>
+<p>Uma limitação honesta: <strong>se a sua conta é anônima, não temos como te avisar de
+nada.</strong> Ver seção 22.</p>
+<hr>
+<h2 id="19-seus-direitos-e-como-exercer-de-verdade">19. Seus direitos, e como exercer de verdade</h2>
+<p>A LGPD garante a qualquer titular — você ou um lead — os direitos abaixo. Todos
+valem aqui.</p>
+<div class="tabela"><table><thead><tr><th>Direito</th><th>Onde está</th></tr></thead><tbody><tr><td>Confirmar se existe tratamento de dados</td><td>Art. 18, I</td></tr>
+<tr><td>Acessar os dados</td><td>Art. 18, II</td></tr>
+<tr><td>Corrigir dado incompleto, inexato ou desatualizado</td><td>Art. 18, III</td></tr>
+<tr><td>Anonimizar, bloquear ou eliminar dado desnecessário, excessivo ou tratado fora da lei</td><td>Art. 18, IV</td></tr>
+<tr><td>Portabilidade</td><td>Art. 18, V</td></tr>
+<tr><td>Eliminar dados tratados com consentimento</td><td>Art. 18, VI</td></tr>
+<tr><td>Saber com quem os dados são compartilhados — a resposta está na <strong>seção 13</strong></td><td>Art. 18, VII</td></tr>
+<tr><td>Ser informado sobre a possibilidade de não consentir e as consequências</td><td>Art. 18, VIII</td></tr>
+<tr><td>Revogar o consentimento</td><td>Art. 18, IX</td></tr>
+<tr><td><strong>Opor-se ao tratamento</strong> feito sem consentimento, quando houver descumprimento da lei</td><td>Art. 18, § 2º</td></tr>
+<tr><td>Pedir revisão de decisão automatizada</td><td>Art. 20</td></tr></tbody></table></div>
+<p>Sobre o <strong>direito de oposição</strong>: ele é o contrapeso natural do legítimo
+interesse invocado na seção 12. Se você é um lead e não quer que suas conversas
+sejam analisadas, diga — e nós tratamos isso como pedido de eliminação e de
+não voltar a tratar, do jeito descrito abaixo. Não vamos te exigir que prove
+antes qual dispositivo da lei foi descumprido.</p>
+<p><strong>Prazos.</strong> Confirmação de existência e acesso: em formato simplificado,
+imediatamente; em declaração clara e completa, em até <strong>15 dias</strong> (Art. 19, I e
+II). Os demais pedidos: no menor prazo possível, e sempre com resposta sobre o
+que foi feito.</p>
+<p><strong>Quando não conseguimos propagar.</strong> O Art. 18, § 6º manda comunicar a
+correção ou eliminação aos agentes com quem houve compartilhamento. Fazemos
+isso na medida do que os contratos permitem — mas seja realista conosco: não
+temos como fazer um modelo de linguagem &quot;esquecer&quot; um pedido já processado, nem
+como reescrever log de plataforma. O que podemos garantir é o nosso banco.</p>
+<hr>
+<h3 id="se-você-é-o-vendedor-usuário-do-sopraa">Se você é o vendedor (usuário do Sopraa)</h3>
+<p>Fale pelo canal da seção 24. Como você é o controlador dos dados dos seus
+leads, atendemos também aos seus pedidos sobre esses dados, na qualidade de
+operador seguindo sua instrução.</p>
+<p><strong>Duas coisas que você precisa saber antes que aconteçam:</strong></p>
+<ol>
+<li><strong>Um pedido de exclusão feito por um lead apaga as suas anotações sobre
+ele.</strong> Não só as análises e a memória da IA: o texto que <strong>você</strong> escreveu.
+Isso é intencional — a anotação é sobre aquela pessoa, e ela é titular do que
+está escrito ali. Mas você merece saber antes, e não descobrir depois.</li>
+<li><strong>Você é avisado.</strong> Sempre que executarmos uma exclusão pedida por um lead
+que atinja dados da sua conta, comunicamos você no e-mail vinculado —
+dizendo qual contato foi apagado e quando. Se a sua conta não tem e-mail
+vinculado, <strong>não temos como te avisar</strong>, e a exclusão acontece do mesmo
+jeito. Este é mais um motivo para vincular um e-mail (seção 22).</li>
+</ol>
+<p><strong>A instrução permanente que você nos dá.</strong> Ao aceitar esta política, você
+instrui o Sopraa, desde já, a atender pedidos verificados de eliminação feitos
+por titulares diretamente a nós, nos termos desta seção. Isso resolve um
+impasse real: sem essa instrução prévia, o operador não poderia apagar dado do
+controlador por conta própria (Art. 39), e o lead ficaria sem resposta quando o
+vendedor não respondesse. Se você não concorda com essa instrução, o caminho é
+não usar o Sopraa.</p>
+<hr>
+<h3 id="se-você-é-um-lead">Se você é um lead</h3>
+<p>Você tem dois caminhos, e os dois funcionam.</p>
+<p><strong>1. O caminho que a lei aponta primeiro: o vendedor.</strong> Quem decidiu tratar
+seus dados foi o vendedor com quem você conversa no WhatsApp. É ele o
+controlador e é ele quem tem o dever de te responder. Ele também é quem
+consegue confirmar quem você é sem burocracia: vocês estão conversando por
+aquele número.</p>
+<p><strong>2. O caminho conosco.</strong> Se você não sabe quem é o vendedor, se ele não te
+responde, ou se prefere falar direto com a gente, escreva para o canal da seção
+23.</p>
+<h4 id="como-funciona-e-por-que-funciona-assim">Como funciona, e por que funciona assim</h4>
+<p>Como não guardamos o seu telefone, não conseguimos te encontrar pelo número
+diretamente. O que guardamos é o hash dele. Então:</p>
+<ol>
+<li>Você nos informa o número usado naquela conversa e diz que quer ser apagado.</li>
+<li>Calculamos o hash desse número — o mesmo cálculo que a extensão faz.</li>
+<li>Apagamos, em <strong>todas as contas do Sopraa</strong>, as linhas que carregam aquele
+hash: as análises, o que a IA entendeu do seu perfil e as anotações
+associadas.</li>
+<li>Confirmamos que o pedido foi executado.</li>
+</ol>
+<p>O número que você informar é usado <strong>exclusivamente</strong> para gerar esse hash e
+localizar os dados, e é descartado depois. Ele não é cadastrado, não entra em
+lista nenhuma e não é usado para te contatar. A base legal dessa coleta é o
+cumprimento de obrigação legal — atender o seu direito do Art. 18 é uma
+obrigação da LGPD, e o número é o dado mínimo que torna isso possível.</p>
+<h4 id="o-que-não-fazemos-de-propósito">O que <strong>não</strong> fazemos, de propósito</h4>
+<p><strong>Não confirmamos, para quem não teve a identidade verificada, se existem ou não
+dados ligados a um número.</strong> Se aceitássemos, o canal viraria uma máquina de
+descobrir informação: qualquer pessoa mandaria um número e saberia se aquela
+pessoa está em alguma base de vendedor do Sopraa, e quanto havia sobre ela.
+Isso violaria os direitos de todos os outros titulares (Art. 18, caput), o
+princípio de segurança (Art. 6º, VII) e o dever do Art. 46.</p>
+<p>Por isso:</p>
+<ul>
+<li><strong>Pedido de eliminação</strong> é executado sem confirmarmos o que existia. A
+resposta é sempre a mesma — &quot;executado&quot; — encontrando ou não encontrando
+dados. Assim o pedido protege quem pede sem informar quem não deveria saber.</li>
+<li><strong>Pedido de confirmação, acesso ou portabilidade</strong> revela existência de dado
+por natureza. Esse só é atendido com verificação de identidade, ou pelo
+vendedor, que consegue te reconhecer pela própria conversa. Vamos te explicar
+o que precisamos e por quê, pedindo o mínimo — não pedimos documento quando
+outra forma resolve.</li>
+<li><strong>Só executamos exclusão a partir de hash calculado de telefone.</strong> Quando a
+identificação daquele contato foi feita pelo nome (seção 10), não executamos
+por nome: nome é fácil demais de adivinhar, e apagar por ele permitiria a
+qualquer pessoa destruir dados de terceiros. Nesses casos o caminho é o
+vendedor.</li>
+</ul>
+<h4 id="três-limitações-que-precisam-ser-ditas">Três limitações que precisam ser ditas</h4>
+<ul>
+<li><strong>O conteúdo das suas mensagens não está guardado em lugar nenhum</strong> — então
+não há como te entregar uma cópia dele. Não é recusa; ele realmente não
+existe do nosso lado. O que existe, e pode ser entregue ou apagado, é o que a
+IA escreveu sobre você.</li>
+<li><strong>Se aquele contato foi identificado pelo nome e não pelo número</strong>, o hash
+calculado a partir do seu telefone não vai encontrar nada. Nesse caso o seu
+pedido não falhou por má vontade: o dado está guardado sob outra chave. O
+vendedor consegue apagá-lo; nós, sem saber quem é o vendedor, não.</li>
+<li><strong>Nada disso é automático.</strong> Não existe botão nem rotina: hoje, uma pessoa da
+nossa equipe executa o comando à mão. Isso é lento, e é honesto dizer que é
+lento.</li>
+</ul>
+<p><strong>Você também pode reclamar diretamente à ANPD</strong> (gov.br/anpd), a qualquer
+momento, sem precisar falar com a gente antes.</p>
+<hr>
+<h2 id="20-cobrança-o-que-coletamos-para-cobrar-de-você">20. Cobrança: o que coletamos para cobrar de você</h2>
+<p>Para criar sua assinatura coletamos <strong>nome completo, CPF ou CNPJ e e-mail</strong>, e
+os enviamos ao <strong>Asaas</strong>, instituição de pagamento contratada para processar a
+cobrança. O CPF ou CNPJ é validado pela quantidade de dígitos e é exigido pelo
+Asaas para emitir a cobrança. Ficam guardados no nosso banco: seu plano, o
+status do pagamento, até quando o acesso pago vale e os identificadores da sua
+conta e da sua assinatura no Asaas — não o documento em si.</p>
+<p><strong>Não existe campo de cartão nem de dados bancários em nenhuma tabela nossa.</strong>
+O pagamento acontece na página do próprio Asaas, e o que volta para cá é só o
+status. Isso mantém o Sopraa fora do alcance de vazamento de cartão: não dá
+para vazar o que nunca entrou.</p>
+<p>Os planos existentes hoje são três:</p>
+<div class="tabela"><table><thead><tr><th>Plano</th><th>Cota de análises por mês</th></tr></thead><tbody><tr><td>Grátis — é o padrão de toda conta nova, e não exige CPF nem cobrança</td><td>20</td></tr>
+<tr><td>Mensal — R$ 50,00</td><td>200</td></tr>
+<tr><td>Anual — valor definido na contratação</td><td>200</td></tr></tbody></table></div>
+<p>Os dados do seu meio de pagamento são tratados pelo Asaas, sob a política de
+privacidade dele.</p>
+<hr>
+<h2 id="21-o-teste-grátis-é-um-por-pessoa-o-que-guardamos-para-impedir-o-segundo">21. O teste grátis é um por pessoa: o que guardamos para impedir o segundo</h2>
+<p>Esta seção descreve a <strong>única coleta que fazemos para o nosso próprio
+interesse</strong>, e não em nome do seu trabalho de vendedor. Ela merece uma seção
+inteira por isso: em todo o resto deste documento o dado é do seu lead e você é
+quem manda. Aqui o dado é <strong>seu</strong>, e quem decide somos nós.</p>
+<h3 id="o-problema-dito-sem-rodeio">O problema, dito sem rodeio</h3>
+<p>O Sopraa dá <strong>3 contatos grátis, uma vez só</strong>. Sua conta começa anônima, sem
+e-mail e sem senha (seção 22) — o que significa que criar outra custa dois
+cliques. Sem nenhuma amarra, os 3 contatos seriam infinitos e o teste não seria
+um teste.</p>
+<p>Então o teste <strong>deixou de pertencer à conta e passou a pertencer à pessoa</strong>.</p>
+<h3 id="os-três-dados-e-eles-não-têm-o-mesmo-peso">Os três dados, e eles não têm o mesmo peso</h3>
+<div class="tabela"><table><thead><tr><th>O que guardamos</th><th>O que é, exatamente</th><th>Trava o teste?</th></tr></thead><tbody><tr><td><strong>Marca do aparelho</strong></td><td>Um número aleatório que a extensão <strong>sorteia</strong> na primeira análise e guarda no armazenamento local do seu navegador. Não é número de série, não é identificador de hardware, não é lido de lugar nenhum do seu computador. É sorteado, como um número de senha de fila</td><td><strong>Sim</strong></td></tr>
+<tr><td><strong>Seu telefone</strong></td><td>O mesmo número que você informa para conectar o seu WhatsApp. É o <strong>seu</strong> número, nunca o do lead — o telefone do lead continua nunca saindo do seu computador (seção 9)</td><td><strong>Sim</strong></td></tr>
+<tr><td><strong>Seu endereço IP</strong></td><td>O endereço da internet que você está usando quando o pedido chega ao nosso servidor</td><td><strong>Não. Nunca</strong></td></tr></tbody></table></div>
+<h3 id="por-que-o-ip-não-trava-nada-e-por-que-guardamos-mesmo-assim">Por que o IP não trava nada — e por que guardamos mesmo assim</h3>
+<p>Vale explicar, porque a intuição de quase todo mundo aqui está errada: <strong>o IP
+não identifica o seu aparelho.</strong> Ele identifica a <em>saída da rede</em> em que você
+está naquele minuto.</p>
+<ul>
+<li>No wi-fi de casa ou do escritório, todo mundo que usa aquela rede aparece com
+o mesmo IP. Travar por IP barraria o seu colega de sala.</li>
+<li>No celular com dados móveis, as operadoras brasileiras colocam <strong>milhares de
+clientes atrás de um mesmo IP</strong>. Travar por IP barraria estranhos.</li>
+<li>E ele muda sozinho quando você troca de wi-fi para 4G, ou quando religa o
+roteador.</li>
+</ul>
+<p>Como trava, ele erraria contra quem não fez nada. Então ele <strong>não trava</strong>. Ele
+fica registrado e aparece numa lista que uma pessoa da nossa equipe olha quando
+uma marca aparece em várias contas. A decisão de bloquear, se houver, é sempre
+de gente, nunca do IP sozinho.</p>
+<h3 id="como-o-bloqueio-funciona-na-prática">Como o bloqueio funciona na prática</h3>
+<p>Somamos os contatos já usados pelas contas que dividem <strong>o mesmo aparelho ou o
+mesmo telefone</strong> que a sua. Não é &quot;conta nova é barrada&quot;: é que os 3 contatos
+são seus, não da conta. Se você usou 2 e criou uma conta nova, encontra <strong>1</strong>
+sobrando — não 3, e não zero.</p>
+<p>Se você <strong>assinar um plano</strong>, nada disso se aplica: assinante tem 200 contatos
+novos por mês e nunca esbarra nesta trava.</p>
+<h3 id="base-legal-e-o-nosso-papel-aqui">Base legal, e o nosso papel aqui</h3>
+<div class="tabela"><table><thead><tr><th>Dado</th><th>Para que</th><th>Base legal</th><th>Nosso papel</th></tr></thead><tbody><tr><td>Marca do aparelho, seu telefone, seu IP</td><td>Impedir que o mesmo teste grátis seja usado várias vezes</td><td>Legítimo interesse — Art. 7º, IX</td><td><strong>Controlador</strong></td></tr></tbody></table></div>
+<p>O interesse é nosso e é concreto: cada análise custa dinheiro nosso em
+inteligência artificial, e um teste grátis que se renova sozinho é um custo sem
+fim. O impacto sobre você é pequeno e delimitado — nenhum desses dados é usado
+para publicidade, para perfilamento comportamental, ou compartilhado com
+qualquer terceiro. Eles não saem do nosso banco.</p>
+<h3 id="por-quanto-tempo">Por quanto tempo</h3>
+<ul>
+<li><strong>Seu IP: 90 dias.</strong> Depois disso ele é apagado. Ele é o único dado desta
+seção que identifica você sem decidir nada, então não há motivo para
+guardá-lo além do prazo em que a fraude ainda faz sentido ser investigada.</li>
+<li><strong>Marca do aparelho e telefone: enquanto a sua conta existir.</strong> Apagá-los
+desfaria a trava — seria o mesmo que não tê-la.</li>
+</ul>
+<p>Vale a mesma ressalva honesta que fazemos na seção 16: <strong>a rotina de expurgo
+ainda não roda sozinha</strong>, ela é executada por nós. Se você quiser o seu IP
+apagado antes dos 90 dias, peça pelo canal da seção 24 e nós apagamos.</p>
+<h3 id="você-pode-discordar-e-isso-não-é-decoração">Você pode discordar, e isso não é decoração</h3>
+<p>Tratamento por legítimo interesse admite oposição (Art. 18, § 2º da LGPD). E,
+antes disso, há um caminho mais simples e mais provável de você precisar:</p>
+<p><strong>Se você foi bloqueado por engano, a gente desbloqueia.</strong> Existe um mecanismo
+para isso, e ele não é promessa — é uma tabela no nosso banco feita só para
+desfazer o bloqueio de uma marca específica. Os casos que mais acontecem:</p>
+<ul>
+<li>você divide o computador com outra pessoa que também testou o Sopraa;</li>
+<li>o seu número de WhatsApp é o da empresa e outro vendedor já usou;</li>
+<li>você comprou um notebook usado, ou reinstalou o navegador de alguém.</li>
+</ul>
+<p>Escreva para o canal da seção 24 dizendo o que aconteceu.</p>
+<h3 id="o-que-esta-trava-não-é">O que esta trava <strong>não</strong> é</h3>
+<p>Ela é um quebra-molas, não um cofre, e dizer o contrário seria mentir para
+você. A marca do aparelho some se você desinstalar a extensão, limpar os dados
+do Chrome ou usar outro perfil do navegador. Nós sabemos disso. Ela existe para
+que o teste grátis não se renove por distração, não para perseguir ninguém.</p>
+<hr>
+<h2 id="22-conta-anônima-e-o-problema-de-não-termos-como-te-avisar">22. Conta anônima — e o problema de não termos como te avisar</h2>
+<p>No primeiro uso, o Sopraa cria uma conta <strong>anônima</strong>: sem e-mail e sem senha. O
+produto funciona antes de qualquer cadastro, de propósito — menos dado coletado
+é melhor. Depois, se quiser, você vincula e-mail e senha; continua sendo a mesma
+conta, e nada é perdido.</p>
+<p>A contrapartida, que precisa estar escrita aqui e não só no painel:</p>
+<ul>
+<li><strong>A sessão vive no armazenamento do navegador.</strong> Limpar os dados do Chrome ou
+reinstalar a extensão faz você perder o acesso àquela conta — e às anotações e
+ao histórico que estavam nela.</li>
+<li><strong>Sem e-mail vinculado, não existe canal para te alcançar.</strong> Não temos como
+te comunicar um incidente de segurança (seção 18), uma mudança relevante
+nesta política (seção 25), a entrada de um novo suboperador (seção 13) ou a
+execução de um pedido de exclusão feito por um lead (seção 19). Não é que a
+gente escolha não avisar: não há endereço.</li>
+<li><strong>E, desde 19/08/2026, perder a conta ficou mais caro.</strong> O teste grátis é um
+por pessoa e fica marcado no seu navegador (seção 21). Se você perder uma
+conta anônima que já usou o teste e criar outra, a nova nasce sem os 3
+contatos — porque, para nós, você é a mesma pessoa, que é exatamente o que a
+trava deveria fazer. <strong>Vincular um e-mail e uma senha é o que evita esse
+aperto</strong>, porque aí você volta para a sua conta em vez de precisar de uma
+nova.</li>
+</ul>
+<p>Não existe hoje um canal de avisos dentro do painel da extensão. O e-mail é o
+único que existe.</p>
+<hr>
+<h2 id="23-crianças-e-adolescentes">23. Crianças e adolescentes</h2>
+<p>O Sopraa é ferramenta de trabalho, destinada a maiores de 18 anos. Não
+direcionamos o produto a crianças ou adolescentes nem coletamos dados deles de
+forma consciente.</p>
+<p>Se um lead menor de idade aparecer numa conversa, o tratamento de dado de
+criança e adolescente exige atenção reforçada (Art. 14 da LGPD) e a avaliação é
+do vendedor, na condição de controlador. Lembrando o desenho da seção 6: <strong>a
+análise dispara sozinha</strong>, então o Sopraa não vai perguntar nem detectar. O
+controle, de novo, é fechar o painel.</p>
+<hr>
+<h2 id="24-com-quem-falar">24. Com quem falar</h2>
+<p><strong>Assuntos de privacidade e proteção de dados:</strong> <a href="mailto:sopraa.vendas@gmail.com">sopraa.vendas@gmail.com</a></p>
+<p>Ao escrever, diga se você é vendedor usuário do Sopraa ou lead. Isso muda o
+caminho de atendimento e acelera a resposta. Os prazos que assumimos estão na
+seção 19.</p>
+<h3 id="sobre-o-encarregado-art-41-da-lgpd-sem-fingir-que-temos-um">Sobre o Encarregado (Art. 41 da LGPD), sem fingir que temos um</h3>
+<p>O Art. 41 manda o controlador indicar um Encarregado pelo tratamento de dados
+pessoais. Nós <strong>não indicamos um</strong>, e dizemos o porquê em vez de deixar um
+cargo de papel:</p>
+<p>O Sopraa é operado por um <strong>agente de tratamento de pequeno porte</strong>, e a
+Resolução CD/ANPD nº 2, de 27 de janeiro de 2022, no seu <strong>Art. 11, dispensa
+esses agentes de indicar o Encarregado</strong> — desde que ofereçam um canal de
+comunicação com o titular para atender ao Art. 41, § 2º, I. Esse canal é o
+e-mail no topo desta seção, e os prazos de resposta da seção 19 valem para
+ele.</p>
+<p>Duas honestidades sobre essa dispensa:</p>
+<ul>
+<li><strong>Ela é condicionada ao porte e ao risco.</strong> A mesma resolução não alcança
+quem realiza tratamento de alto risco nos termos do Art. 4º dela — que exige
+um critério geral (larga escala, ou potencial de dano relevante) somado a um
+específico. Hoje o Sopraa não opera em larga escala. No dia em que operar,
+esta seção muda: um Encarregado será nomeado, com nome e contato publicados
+aqui.</li>
+<li><strong>Dispensa de nomear não é dispensa de responder.</strong> Tudo que um Encarregado
+faria — receber reclamação do titular, prestar esclarecimento, se comunicar
+com a ANPD — continua sendo feito, pelo canal acima, por quem opera o
+Sopraa.</li>
+</ul>
+<hr>
+<h2 id="25-mudanças-nesta-política">25. Mudanças nesta política</h2>
+<p>Quando esta política mudar, a data de revisão no topo muda junto. Se a mudança
+for relevante — nova finalidade, novo suboperador, novo destino internacional,
+mudança em retenção — avisamos no e-mail vinculado à sua conta, quando houver
+um, antes de a mudança valer.</p>
+<p>Compromisso que vale mais que o aviso: <strong>esta política descreve o sistema como
+ele é, não como a gente gostaria que ele fosse.</strong> A minuta anterior deste
+documento afirmava, três vezes, que cada análise começava em um clique seu. Não
+começava. A seção 6 existe porque preferimos jogar fora uma frase confortável a
+publicar um controle que não existe.</p>
+<p>Se o código mudar, o texto muda. Se o texto disser algo que o software não faz,
+é um defeito nosso e a gente quer saber — escreva para o canal da seção 24.</p>
+
+<p class="rodape">Sopraa — este documento também vive no repositório do produto,
+com o histórico de cada mudança.</p>
+</main>
+</body>
+</html>
