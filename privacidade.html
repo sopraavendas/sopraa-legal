@@ -314,7 +314,7 @@ Nenhum conteúdo de conversa é guardado ali.</p>
 <h2 id="9-o-que-realmente-sai-do-seu-computador">9. O que realmente sai do seu computador</h2>
 <h3 id="a-cada-análise-automática-ver-seção-6">A cada análise (automática — ver seção 6)</h3>
 <div class="tabela"><table><thead><tr><th>O que</th><th>Sai do seu PC?</th><th>Detalhe</th></tr></thead><tbody><tr><td>Nome do contato</td><td><strong>Sim</strong></td><td>Como aparece no WhatsApp</td></tr>
-<tr><td>Telefone do lead</td><td><strong>Não</strong></td><td>Vira hash SHA-256 no seu navegador e é descartado</td></tr>
+<tr><td>Telefone do lead</td><td><strong>Sim</strong></td><td>Só os dígitos, como o WhatsApp guarda. Fica associado ao hash SHA-256 do próprio número, que continua sendo a chave do registro. Até 22/08/2026 só o hash saía; desde então o número acompanha, para o painel do gestor do seu time mostrar a carteira por número</td></tr>
 <tr><td>Mensagens da conversa</td><td><strong>Sim</strong></td><td>Até 24 mensagens recentes, cada uma cortada em 320 caracteres</td></tr>
 <tr><td>Métricas da conversa</td><td><strong>Sim</strong></td><td>Tempo médio de resposta de cada lado, quem falou por último, há quanto tempo está parado, proporção de áudio</td></tr>
 <tr><td>Nome de perfil do lead</td><td><strong>Não</strong></td><td>É lido do banco local, mas não entra no envio</td></tr>
@@ -371,12 +371,20 @@ de frase que transforma uma imprecisão em declaração falsa.</p>
 Isso não é uma promessa de política: é uma ausência estrutural. O texto
 trafega, é analisado e é descartado. Ressalva importante: <strong>ausência de
 tabela não é ausência de log</strong> — ver a seção 11.</li>
-<li><strong>O telefone do lead.</strong> Só o hash. Note a palavra <strong>lead</strong>: o seu próprio
-número é guardado, quando você conecta o seu WhatsApp e para o teste grátis
-não se renovar sozinho (seções 21 e 22). A regra de nunca guardar telefone
-sempre valeu para quem está do outro lado da conversa, e continua valendo.</li>
 <li><strong>Dados de cartão ou conta bancária.</strong> Não existe campo para isso.</li>
 </ul>
+<h3 id="o-telefone-do-lead-fica-gravado-e-o-que-isso-significa">O telefone do lead fica gravado — e o que isso significa</h3>
+<p>Até 22/08/2026 o telefone do lead nunca saía do seu navegador: virava hash e
+era descartado. A partir dessa data ele <strong>fica gravado</strong>, só os dígitos, ao
+lado do hash, junto com o nome do contato como você o salvou. O motivo é
+direto: o painel do gestor do seu time mostra a carteira por número, e um
+código de seis letras não diz a ninguém de quem é a conversa.</p>
+<p>O que isso <strong>não</strong> muda: o hash continua sendo a chave de tudo; a conversa
+continua não sendo guardada; o gestor continua vendo ritmo, etapa e valor —
+nunca o texto. E o número é apagado junto com o resto quando você esquece um
+contato (seção 19) ou quando o lead pede exclusão (seção 23).</p>
+<p>Lead analisado antes de 22/08/2026 só recebe o número na próxima análise
+feita pela extensão atualizada. Até lá, o registro dele tem só o hash.</p>
 <h3 id="a-parte-que-quase-toda-política-esconde-o-resultado-carrega-a-conversa">A parte que quase toda política esconde: o resultado carrega a conversa</h3>
 <p>Dizer &quot;o conteúdo não é guardado&quot; é verdade e é insuficiente. O que fica
 gravado em <code>analyses.result</code> e em <code>lead_states.summary</code> é o que a IA escreveu —
@@ -747,14 +755,17 @@ aquele número.</p>
 responde, ou se prefere falar direto com a gente, escreva para o canal da seção
 23.</p>
 <h4 id="como-funciona-e-por-que-funciona-assim">Como funciona, e por que funciona assim</h4>
-<p>Como não guardamos o seu telefone, não conseguimos te encontrar pelo número
-diretamente. O que guardamos é o hash dele. Então:</p>
+<p>Os seus dados estão associados ao hash do seu número, e — desde 22/08/2026 —
+também ao próprio número, quando o vendedor te analisou com a extensão
+atualizada. Então:</p>
 <ol>
 <li>Você nos informa o número usado naquela conversa e diz que quer ser apagado.</li>
-<li>Calculamos o hash desse número — o mesmo cálculo que a extensão faz.</li>
+<li>Calculamos o hash desse número — o mesmo cálculo que a extensão faz — e
+procuramos pelo número e pelo hash, para alcançar também os registros
+feitos quando só o hash existia.</li>
 <li>Apagamos, em <strong>todas as contas do Sopraa</strong>, as linhas que carregam aquele
-hash: as análises, o que a IA entendeu do seu perfil e as anotações
-associadas.</li>
+hash: as análises, o que a IA entendeu do seu perfil, as anotações
+associadas, e o próprio número e nome gravados.</li>
 <li>Confirmamos que o pedido foi executado.</li>
 </ol>
 <p>O número que você informar é usado <strong>exclusivamente</strong> para gerar esse hash e
